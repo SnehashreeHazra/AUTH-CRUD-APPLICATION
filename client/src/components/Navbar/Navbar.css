@@ -1,0 +1,86 @@
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  padding: 20px 50px;
+}
+.navbar_logo {
+  width: 120px;
+  cursor: pointer;
+}
+.navbar_login_btn {
+  display: flex;
+  column-gap: 5px;
+  border-radius: 20px;
+  cursor: pointer;
+  background-color: transparent;
+  align-items: center;
+  padding: 8px 15px;
+}
+.navbar_user_section {
+  position: relative;
+  display: inline-block;
+}
+
+.navbar_avatar {
+  background-color: #4f46e5; /* Example Indigo-600 */
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  text-align: center;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Initially hide the menu */
+.navbar_menu {
+  display: none;
+  position: absolute;
+  top: 120%; /* Show just below avatar */
+  right: 0;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  min-width: 160px;
+  z-index: 1000;
+}
+
+/* Show menu on hover */
+.navbar_user_section:hover .navbar_menu {
+  display: block;
+}
+
+/* Menu styling */
+.navbar_menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 10px 0;
+}
+
+.navbar_menu li {
+  padding: 10px 20px;
+  transition: background-color 0.2s ease;
+}
+
+.navbar_menu li:hover {
+  background-color: #f3f4f6; /* Tailwind gray-100 */
+}
+
+.navbar_menu button {
+  background: none;
+  border: none;
+  color: #111827; /* Tailwind gray-900 */
+  font-size: 14px;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+}

@@ -1,0 +1,95 @@
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-image: url("../assets/bg_img.png");
+}
+
+/* ********************Login CSS***************** */
+.login {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to right, #bfdbfe, #c084fc);
+  flex-direction: column;
+}
+.login_logo {
+  position: absolute;
+  left: 40px;
+  top: 20px;
+  cursor: pointer;
+  width: 120px;
+}
+.form_group {
+  display: flex;
+  align-items: center;
+  column-gap: 5px;
+  padding: 10px 20px;
+  background-color: #333a5c;
+  border-radius: 20px;
+  width: 300px;
+  margin: 15px 0;
+}
+.form_group input {
+  background-color: transparent;
+  color: white;
+  border: none;
+  outline: none;
+}
+.login_form_container {
+  background-color: #0f172a;
+  padding: 50px;
+  border-radius: 20px;
+  color: white;
+  text-align: center;
+}
+.forgot_password {
+  text-align: left;
+  color: #6366f1;
+  cursor: pointer;
+}
+.sign_up_btn {
+  width: 100%;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+  background: linear-gradient(to right, #6366f1, #312e81);
+  color: white;
+}
+.have_account {
+  margin-top: 20px;
+  color: #9ca3af;
+}
+.have_account span {
+  text-decoration: underline;
+  cursor: pointer;
+  color: #60a5fa;
+}
+.otp_inputs {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.otp_input {
+  background-color: #333a5c;
+  text-align: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 5px;
+  color: white;
+  border: none;
+  outline: none;
+}
+.verify_email_btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  border: none;
+  background-color: #6366f1;
+  color: white;
+}
